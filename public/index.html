@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Produtos — Listar e Adicionar</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="container">
+<h1>Produtos</h1>
+
+
+<section class="card">
+<h2>Adicionar produto</h2>
+<form id="product-form">
+<label>
+Nome<br>
+<input type="text" id="name" required>
+</label>
+<label>
+Descrição<br>
+<input type="text" id="description">
+</label>
+<label>
+Preço (R$)<br>
+<input type="number" id="price" step="0.01" min="0" required>
+</label>
+<button type="submit">Adicionar</button>
+</form>
+<div id="form-msg" class="msg"></div>
+</section>
+
+
+<section class="card">
+<h2>Lista de produtos</h2>
+<div id="loading">Carregando...</div>
+<ul id="products-list"></ul>
+</section>
+</main>
+
+
+<script src="app.js"></script>
+</body>
+</html>
